@@ -1,0 +1,18 @@
+{% if name %}<p>Details received for {{ name }}.</p>{% endif %}
+
+<form method="POST" class="box">
+  <p>Student name <input name="student_name" required></p>
+  <p>Class <input name="class_name" required></p>
+  <p>Study hours per day <input type="number" name="study_hours" min="0" max="24" step="0.5" required></p>
+  <p>Attendance (%) <input type="number" name="attendance" min="0" max="100" step="0.1" required></p>
+  <p>Previous year marks (/100) <input type="number" name="prev_year_marks" min="0" max="100" step="0.1" required></p>
+
+  {% for s in subjects %}
+  <h3>{{ s }}</h3>
+  CT1 (/30) <input type="number" name="{{ s }}_ct1" min="0" max="30" step="0.5" required>
+  CT2 (/30) <input type="number" name="{{ s }}_ct2" min="0" max="30" step="0.5" required>
+  Assignment (/25) <input type="number" name="{{ s }}_assignment" min="0" max="25" step="0.5" required>
+  {% endfor %}
+
+  <p><button type="submit">Predict marks</button></p>
+</form>

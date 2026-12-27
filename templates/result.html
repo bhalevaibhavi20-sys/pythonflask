@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f4f8;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .result {
+            background: white;
+            padding: 40px;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #234b78;
+        }
+
+        h2 {
+            color: green;
+            font-size: 40px;
+        }
+
+        a {
+            display: inline-block;
+            background: #234b78;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="result">
+
+    <h1>Prediction Result</h1>
+
+    <p>Predicted Final Grade (G3)</p>
+
+    <h2>{{ prediction }} / 20</h2>
+
+    <a href="/">Predict Another Student</a>
+
+</div>
+
+</body>
+</html>
